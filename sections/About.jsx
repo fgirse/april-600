@@ -32,9 +32,9 @@ const About = () => (
           width="230"
           alt="Leuchtturm"
           className="shape-lighthouse h-48 w-48"
-        /></div>              
-        
-        <p className = "text-[1.0rem] text-gray-300 md:text-[1.33rem] lg:text-[1.66rem]"> In Hommage an eine typische Kiez-Kneipe auf St.Pauli, haben wir im
+        /></div>
+
+        <p className = "text-[1.3rem] text-gray-300 md:text-[1.33rem] lg:text-[1.66rem]"> In Hommage an eine typische Kiez-Kneipe auf St.Pauli, haben wir im
         Herzen von Freiburg ein Lokal eröffnet, welches es so südlich der Elbe
         wohl kein zweites Mal gibt. Ausgebaut im Stile eines Schiffrumpfes, ist
         der im Zentrum der Altstadt gelegene Rettungsanker-Freiburg idealer
@@ -45,9 +45,9 @@ const About = () => (
         Sie uns an oder kontaktieren Sie uns vor Ort oder schreiben Sie uns
 
 
-      
-        email. Wir freuen uns Sie im Rettungsanker begrüsssen zu dürfen.</p> 
-        
+
+        email. Wir freuen uns Sie im Rettungsanker begrüsssen zu dürfen.</p>
+
         <div className="flex flex-row justify-center items-center gap-x-5">
         <Image
           src="/portraitmick.png"
